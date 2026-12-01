@@ -12,4 +12,4 @@ API desenvolvida para o sistema de gestão escolar, responsável por gerir aluno
 * **PostgreSQL** (Base de dados relacional)
 * **TypeORM** (Mapeamento Objeto-Relacional)
 * Alojamento: **Render**
-
+https://pw-gerenciador2-backend.onrender.com/
